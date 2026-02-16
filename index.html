@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MÉTODO RECONQUISTAR | O Protocolo</title>
+    
+    <!-- Resource Hints for LCP Speed -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+
+    <!-- Facebook Pixel Code - Deferred to prevent Main Thread blocking -->
+    <script>
+    window.addEventListener('load', function() {
+        setTimeout(function() {
+            !function(f,b,e,v,n,t,s)
+            {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+            n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+            if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+            n.queue=[];t=b.createElement(e);t.async=!0;
+            t.src=v;s=b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t,s)}(window, document,'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+            fbq('init', '554251983962820');
+            fbq('track', 'PageView');
+            fbq('track', 'ViewContent');
+        }, 1500); // 1.5s delay to prioritize critical content
+    });
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Inter:wght@300;400;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    
+    <style>
+        :root {
+            --bg-graphite: #1A1A1D;
+            --accent-red: #FF0033;
+            --pure-white: #FFFFFF;
+        }
+        
+        body {
+            background-color: var(--bg-graphite);
+            color: var(--pure-white);
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .font-heading { font-family: 'Montserrat', sans-serif; font-weight: 900; }
+        .font-mono { font-family: 'JetBrains Mono', monospace; }
+
+        /* Critical Grid Background - Optimized opacity for GPU acceleration */
+        .grid-pattern {
+            background-image: radial-gradient(circle, #ffffff08 1px, transparent 1px);
+            background-size: 30px 30px;
+            will-change: transform;
+        }
+
+        .cta-glow {
+            box-shadow: 0 0 25px rgba(255, 0, 51, 0.4);
+            transform: translateZ(0); /* Force GPU */
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Rendering Optimization for long pages */
+        .section-optimized {
+            content-visibility: auto;
+            contain-intrinsic-size: 1px 500px;
+        }
+
+        .text-stroke {
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+            color: transparent;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "lucide-react": "https://esm.sh/lucide-react@0.460.0"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+</body>
+</html>
